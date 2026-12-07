@@ -1,5 +1,5 @@
 {
-  "name": "@choreohq/sdk",
+  "name": "@runchoreo/sdk",
   "version": "0.1.0",
   "private": true,
   "description": "A small client for the Choreo public API (/api/v1). No dependencies.",
