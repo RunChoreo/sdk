@@ -1,0 +1,11 @@
+{
+  // What a published package holds: plain JavaScript and its types in dist/.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": "dist",
+    "declaration": true,
+    "sourceMap": false
+  },
+  "include": ["src/index.ts"]
+}
